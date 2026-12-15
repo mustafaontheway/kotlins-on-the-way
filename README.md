@@ -1,13 +1,16 @@
-# Kotlin:
+## Kotlins:
 
-* Compose Multiplatform & Kotlin Multiplatform
+# Part 1 (2027-2028):
 
-* Apps
+  * Pure Kotlin
 
-* Coroutines
+  * Coroutines
 
-* Ktor
+  * Ktor
 
-* Koog
+  * Koog
 
-* Games
+# Part 2 (Not Yet):
+
+  * Apps
+
