@@ -1,6 +1,6 @@
-## Kotlins:
+# Kotlins:
 
-# Part 1 (2027-2028):
+## Part 1 (2027-2028):
 
   * Pure Kotlin
 
@@ -10,7 +10,7 @@
 
   * Koog
 
-# Part 2 (Not Yet):
+## Part 2 (Not Yet):
 
   * Apps
 
