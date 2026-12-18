@@ -12,5 +12,5 @@
 
 ## Part 2 (Not Yet):
 
-  * Apps
+  * CMP & KMP
 
