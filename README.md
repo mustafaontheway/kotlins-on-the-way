@@ -1,18 +1,16 @@
-# Kotlins:
+# Regeneration:
 
-## Part 1 (2027-2028):
+## Part 1: Logic (2027-2028):
 
-  * Pure Kotlin
+  * Golang
 
-  * Coroutines
+  * API
 
-  * Ktor
+  * Agents
 
-  * Koog
+## Part 2: UI and Apps (Not Yet):
 
-## Part 2 (Not Yet):
+  * Kotlin Compose Multiplatformn
 
-  * CMP & KMP
-
-  * Glimmer
+  * Jetpack Glimmer, Wear OS
 
