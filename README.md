@@ -1,16 +1,16 @@
 # Regeneration:
 
-## Part 1: Logic (2027):
+## Part 1: Logic:
 
-  * Golang
+  * Golang (2027)
 
-  * API
+  * API (2027)
 
-  * Agents
+  * Agents (2027)
 
-## Part 2: UI and Apps (2027 - 2028):
+## Part 2: UI and Apps:
 
-  * Kotlin Compose Multiplatform
+  * Kotlin & Compose Multiplatform (2028)
 
-  * Jetpack Glimmer, Wear OS
+  * Jetpack Glimmer, Wear OS (2028)
 
